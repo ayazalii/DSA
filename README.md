@@ -343,6 +343,7 @@ Welcome to my repository of LeetCode solutions! Here, I consistently solve and d
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/ayazalii/DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ayazalii/DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0509-fibonacci-number](https://github.com/ayazalii/DSA/tree/master/0509-fibonacci-number) |
+| [0672-bulb-switcher-ii](https://github.com/ayazalii/DSA/tree/master/0672-bulb-switcher-ii) |
 | [0877-stone-game](https://github.com/ayazalii/DSA/tree/master/0877-stone-game) |
 | [1201-ugly-number-iii](https://github.com/ayazalii/DSA/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/ayazalii/DSA/tree/master/1352-product-of-the-last-k-numbers) |
@@ -500,6 +501,7 @@ Welcome to my repository of LeetCode solutions! Here, I consistently solve and d
 | [0301-remove-invalid-parentheses](https://github.com/ayazalii/DSA/tree/master/0301-remove-invalid-parentheses) |
 | [0399-evaluate-division](https://github.com/ayazalii/DSA/tree/master/0399-evaluate-division) |
 | [0547-number-of-provinces](https://github.com/ayazalii/DSA/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/ayazalii/DSA/tree/master/0672-bulb-switcher-ii) |
 | [0841-keys-and-rooms](https://github.com/ayazalii/DSA/tree/master/0841-keys-and-rooms) |
 | [0994-rotting-oranges](https://github.com/ayazalii/DSA/tree/master/0994-rotting-oranges) |
 | [1096-brace-expansion-ii](https://github.com/ayazalii/DSA/tree/master/1096-brace-expansion-ii) |
@@ -540,6 +542,7 @@ Welcome to my repository of LeetCode solutions! Here, I consistently solve and d
 | [0268-missing-number](https://github.com/ayazalii/DSA/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/ayazalii/DSA/tree/master/0287-find-the-duplicate-number) |
 | [0338-counting-bits](https://github.com/ayazalii/DSA/tree/master/0338-counting-bits) |
+| [0672-bulb-switcher-ii](https://github.com/ayazalii/DSA/tree/master/0672-bulb-switcher-ii) |
 | [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/ayazalii/DSA/tree/master/1318-minimum-flips-to-make-a-or-b-equal-to-c) |
 | [1386-cinema-seat-allocation](https://github.com/ayazalii/DSA/tree/master/1386-cinema-seat-allocation) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/ayazalii/DSA/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -637,6 +640,7 @@ Welcome to my repository of LeetCode solutions! Here, I consistently solve and d
 | [0399-evaluate-division](https://github.com/ayazalii/DSA/tree/master/0399-evaluate-division) |
 | [0437-path-sum-iii](https://github.com/ayazalii/DSA/tree/master/0437-path-sum-iii) |
 | [0547-number-of-provinces](https://github.com/ayazalii/DSA/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/ayazalii/DSA/tree/master/0672-bulb-switcher-ii) |
 | [0841-keys-and-rooms](https://github.com/ayazalii/DSA/tree/master/0841-keys-and-rooms) |
 | [0872-leaf-similar-trees](https://github.com/ayazalii/DSA/tree/master/0872-leaf-similar-trees) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/ayazalii/DSA/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
