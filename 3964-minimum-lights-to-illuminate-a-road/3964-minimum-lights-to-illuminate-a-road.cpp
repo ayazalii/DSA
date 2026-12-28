@@ -1,34 +1,27 @@
+constexpr int N=1e5;
+int sweep[N+1]; 
 class Solution {
 public:
     int minLights(vector<int>& lights) {
-        int n=lights.size();
-        vector<int> max_reach(n,-1);
-
-        for(int i=0;i<n;++i){
-            if(lights[i]>0){
-                int left = max(0,i-lights[i]);
-                int right=min(n-1,i+lights[i]);
-                max_reach[left]=max(max_reach[left],right);
+        const int n=lights.size();
+        for(int i=0; i<n; i++){
+            const int x=lights[i];
+            if (x==0) continue;
+            const int l=max(0, i-x), r=min(n-1, i+x);
+            sweep[l]++;
+            sweep[r+1]--;
+        }
+        int cnt=0, ans=0;
+        for(int i=0; i<n; i++){
+            cnt+=sweep[i];
+            if (cnt==0) {
+                ans++;
+                cnt++;
+                sweep[i]++;
+                sweep[min(n, i+3)]--;
             }
         }
-        int current_max=-1;
-        for(int i=0;i<n;++i){
-            current_max=max(current_max,max_reach[i]);
-            max_reach[i]=current_max;
-        }
-        int additional_bulbs=0;
-        int i=0;
-
-        while(i<n){
-            if(max_reach[i]>=i){
-                i=max_reach[i]+1;
-            } else{
-                additional_bulbs++;
-                int placed_at=min(n-1,i+1);
-                int right_coverage=min(n-1,placed_at+1);
-                i=right_coverage+1;
-            }
-        }
-        return additional_bulbs;
+        memset(sweep, 0, (n+1)*sizeof(int));
+        return ans;
     }
 };
