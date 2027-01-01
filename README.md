@@ -862,6 +862,7 @@ Welcome to my repository of LeetCode solutions! Here, I consistently solve and d
 | ------- |
 | [0162-find-peak-element](https://github.com/ayazalii/DSA/tree/master/0162-find-peak-element) |
 | [0268-missing-number](https://github.com/ayazalii/DSA/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/ayazalii/DSA/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/ayazalii/DSA/tree/master/0287-find-the-duplicate-number) |
 | [0374-guess-number-higher-or-lower](https://github.com/ayazalii/DSA/tree/master/0374-guess-number-higher-or-lower) |
 | [0875-koko-eating-bananas](https://github.com/ayazalii/DSA/tree/master/0875-koko-eating-bananas) |
@@ -989,6 +990,7 @@ Welcome to my repository of LeetCode solutions! Here, I consistently solve and d
 ## Interactive
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/ayazalii/DSA/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/ayazalii/DSA/tree/master/0374-guess-number-higher-or-lower) |
 ## Pigeonhole Principle
 |  |
